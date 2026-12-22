@@ -1,4 +1,4 @@
-![AirAI — Connect to Wi-Fi. Access AI.](https://raw.githubusercontent.com/AirAI-HQ/.github/main/assets/airai.png)
+![AirAI — Connect to Wi-Fi. Access AI.](https://raw.githubusercontent.com/AirAI-HQ/.github/main/assets/airai.png?v=2)
 
 <h2 align="center">连上公司 Wi-Fi，就能用公司模型。</h2>
 
